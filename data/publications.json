@@ -14,6 +14,48 @@
     "link": "https://arxiv.org/abs/2610.08703"
   },
   {
+    "authors": "Jinsook Lee, Kirk Vanacore, Zhuqian Zhou, Bakhtawar Ahtisham, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Domain-Adapted Retrieval for In-Context Annotation of Pedagogical Dialogue Acts",
+    "venue": "COLM 2026",
+    "link": "https://arxiv.org/abs/2604.03127"
+  },
+  {
+    "authors": "Haocheng Zhang, Zhuqian Zhou, Kirk Vanacore, Bakhtawar Ahtisham, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Redact or Keep? A Fully Local AI Cascade for Educational Dialogue De-Identification",
+    "venue": "KDD 2026 (AI for Education Day)",
+    "link": "https://arxiv.org/abs/2606.18372"
+  },
+  {
+    "authors": "Kirk Vanacore, Jinsook Lee, Bakhtawar Ahtisham, Sarah Shaw, Justin Reich, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "From Tutor Moves to Tutoring States: Modeling the Timing and Sequencing of Pedagogical Strategies for Student Engagement",
+    "venue": "L@S 2026",
+    "link": "https://www.semanticscholar.org/paper/92593395c016d41104a6b8742935e19d917dabc3"
+  },
+  {
+    "authors": "Kirk Vanacore, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "How Well Do Large Language Models Recognize Instructional Moves? Establishing Baselines for Foundation Models in Educational Discourse",
+    "venue": "L@S 2026",
+    "link": "https://www.semanticscholar.org/paper/c751636095277b8e4944f8d8322279b77f98a801"
+  },
+  {
+    "authors": "Danielle R. Thomas, Conrad Borchers, Kirk Vanacore, Ken Koedinger, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Modernizing Ground Truth: Four Shifts Toward Improving Reliability and Validity in AI in Education",
+    "venue": "AIED 2026",
+    "link": "https://arxiv.org/abs/2603.29141"
+  },
+  {
+    "authors": "Corina Luca Focsan, Marie Cynthia Abijuru Kamikazi, Tamisha Thompson, J. St. John, Kirk Vanacore, Danielle R. Thomas, Ken Koedinger, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Does the TalkMoves Codebook Generalize to One-on-One Tutoring and Multimodal Interaction?",
+    "venue": "AIED 2026",
+    "link": "https://arxiv.org/abs/2604.13380"
+  },
+  {
     "authors": "Bakhtawar Ahtisham, Kirk Vanacore, Jinsook Lee, Zhuqian Zhou, Doug Pietrzak, Rene F. Kizilcec",
     "year": 2026,
     "title": "AI Annotation Orchestration: Evaluating LLM verifiers to Improve the Quality of LLM Annotations in Learning Analytics",

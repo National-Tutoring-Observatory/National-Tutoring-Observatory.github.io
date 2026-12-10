@@ -14,6 +14,20 @@
     "link": "https://arxiv.org/abs/2610.08703"
   },
   {
+    "authors": "René Kizilcec, Kirk Vanacore, Zhuqian Zhou, Doug Pietrzak, Jorge Dias, Haocheng Zhang, Bakhtawar Ahtisham, Joshua Marland, Rachel Slama, Justin Reich, Kenneth Koedinger",
+    "year": 2026,
+    "title": "Million Tutoring Moves (MTM): An Open Multimodal Dataset for the Science of Tutoring",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2605.08092"
+  },
+  {
+    "authors": "Daryl Hedley, Doug Pietrzak, Jorge Dias, Ian Burden, Bakhtawar Ahtisham, Zhuqian Zhou, Kirk Vanacore, Josh Marland, Rachel Slama, Justin Reich, Kenneth Koedinger, René Kizilcec",
+    "year": 2026,
+    "title": "Sandpiper: Orchestrated AI-Annotation for Educational Discourse at Scale",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2603.08406"
+  },
+  {
     "authors": "Jinsook Lee, Kirk Vanacore, Zhuqian Zhou, Bakhtawar Ahtisham, Rene F. Kizilcec",
     "year": 2026,
     "title": "Domain-Adapted Retrieval for In-Context Annotation of Pedagogical Dialogue Acts",

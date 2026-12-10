@@ -14,6 +14,20 @@
     "link": "https://arxiv.org/abs/2610.08703"
   },
   {
+    "authors": "Feiyan Li, Zhuqian Zhou, Rene F. Kizilcec, Kirk Vanacore, Bingyixuan Dong",
+    "year": 2027,
+    "title": "How Human Tutors Respond to Student Moves: A Lag Sequential Analysis of Online Mathematics Tutoring",
+    "venue": "LAK27",
+    "link": ""
+  },
+  {
+    "authors": "Zeyu He, Zhuqian Zhou, Kirk Vanacore, Rene F. Kizilcec, T.-H. K. Huang",
+    "year": 2026,
+    "title": "Experts Rise Where LLMs Disagree: Using Cross-Model Disagreement to Target Expert Effort in LLM Codebook Revision for Large-Scale Annotation",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2609.26926"
+  },
+  {
     "authors": "René Kizilcec, Kirk Vanacore, Zhuqian Zhou, Doug Pietrzak, Jorge Dias, Haocheng Zhang, Bakhtawar Ahtisham, Joshua Marland, Rachel Slama, Justin Reich, Kenneth Koedinger",
     "year": 2026,
     "title": "Million Tutoring Moves (MTM): An Open Multimodal Dataset for the Science of Tutoring",
@@ -26,6 +40,27 @@
     "title": "Sandpiper: Orchestrated AI-Annotation for Educational Discourse at Scale",
     "venue": "arXiv preprint",
     "link": "https://arxiv.org/abs/2603.08406"
+  },
+  {
+    "authors": "Bakhtawar Ahtisham, Kirk Vanacore, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Optimizing LLM Annotation of Classroom Discourse through Multi-Agent Orchestration",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2603.13353"
+  },
+  {
+    "authors": "Zhuqian Zhou, Kirk Vanacore, Tamisha Thompson, J. St. John, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Tutor Move Taxonomy: A Theory-Aligned Framework for Analyzing Instructional Moves in Tutoring",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2603.05778"
+  },
+  {
+    "authors": "Jinsook Lee, Kirk Vanacore, Zhuqian Zhou, Bakhtawar Ahtisham, Jeanine Grutter, Rene F. Kizilcec",
+    "year": 2026,
+    "title": "Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation: LLM-Assisted and Gold-Label-Free Evaluation",
+    "venue": "arXiv preprint",
+    "link": "https://arxiv.org/abs/2601.12061"
   },
   {
     "authors": "Jinsook Lee, Kirk Vanacore, Zhuqian Zhou, Bakhtawar Ahtisham, Rene F. Kizilcec",

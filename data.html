@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data - National Tutoring Observatory</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+    <!-- Navbar Component -->
+    <div id="navbar-container"></div>
+
+    <main>
+        <!-- Header Section -->
+        <section class="py-5 px-4 px-md-5">
+            <div class="container-fluid px-0">
+                <div class="row g-0">
+                    <div class="col-12">
+                        <div class="d-flex flex-column gap-3">
+                            <div class="d-flex flex-column gap-1">
+                                <h1 class="fw-semibold mb-0" style="font-size: 36px; line-height: 48px; color: #222222;">
+                                    Data
+                                </h1>
+                            </div>
+                            <p class="mb-0 body-text">
+                                Our tutoring data is de-identified and free to use, with a CC BY 4.0 license. Each dataset is on Hugging Face, and you get access as soon as you accept the Data Use Terms there. The terms protect the students and tutors in the sessions: please never try to identify anyone.
+                            </p>
+                            <a href="https://huggingface.co/collections/NationalTutoringObservatory/million-tutor-moves-6aeccda43f26d8c881cae5e1" target="_blank" rel="noopener noreferrer" class="btn btn-primary d-inline-flex align-items-center gap-2 align-self-start">
+                                <span>See all data on Hugging Face</span>
+                                <i data-feather="external-link" class="icon-20"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Datasets Section: add one card for each release -->
+        <section class="pb-5 px-4 px-md-5 pt-0">
+            <div class="container-fluid px-0">
+                <div class="d-flex flex-column gap-3">
+                    <div class="card border rounded-3 w-100 publication-card">
+                        <div class="card-body d-flex flex-column gap-2 p-4">
+                            <p class="small opacity-75 mb-0" style="font-size: 15px; line-height: 18px; color: #222222;">
+                                Sample • November 2026
+                            </p>
+                            <h2 class="fw-semibold mb-0" style="font-size: 20px; line-height: 28px; color: #222222;">
+                                Million Tutor Moves, release&nbsp;0
+                            </h2>
+                            <p class="body-text mb-0">
+                                Four tutoring sessions from different programs, de-identified by hand. Use it to see the format before the larger releases come out.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-2">
+                                <a href="https://huggingface.co/datasets/NationalTutoringObservatory/mtm-000-sample" target="_blank" rel="noopener noreferrer" class="btn btn-secondary d-inline-flex align-items-center gap-2">
+                                    <span>View release 0</span>
+                                    <i data-feather="external-link" class="icon-20"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border rounded-3 w-100 publication-card">
+                        <div class="card-body d-flex flex-column gap-2 p-4">
+                            <p class="small opacity-75 mb-0" style="font-size: 15px; line-height: 18px; color: #222222;">
+                                Test set • 2026
+                            </p>
+                            <h2 class="fw-semibold mb-0" style="font-size: 20px; line-height: 28px; color: #222222;">
+                                MathEd-PII
+                            </h2>
+                            <p class="body-text mb-0">
+                                1,000 math tutoring sessions with the personal details labeled and replaced. Use it to train and test tools that take personal details out of tutoring transcripts.
+                            </p>
+                            <div class="d-flex flex-wrap gap-2 mt-2">
+                                <a href="https://huggingface.co/datasets/NationalTutoringObservatory/MathEd-PII" target="_blank" rel="noopener noreferrer" class="btn btn-secondary d-inline-flex align-items-center gap-2">
+                                    <span>View MathEd-PII</span>
+                                    <i data-feather="external-link" class="icon-20"></i>
+                                </a>
+                                <a href="https://arxiv.org/abs/2602.16571" target="_blank" rel="noopener noreferrer" class="btn btn-secondary d-inline-flex align-items-center gap-2">
+                                    <span>Read the paper</span>
+                                    <i data-feather="external-link" class="icon-20"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="body-text mt-4 mb-0">
+                    Questions about the data? <a href="contact.html" class="text-danger">Contact us</a>.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Component -->
+    <div id="footer-container"></div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Component Loader -->
+    <script src="js/components.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <!-- Initialize Feather Icons -->
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
+

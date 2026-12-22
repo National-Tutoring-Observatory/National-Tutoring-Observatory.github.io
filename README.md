@@ -28,6 +28,7 @@ All dynamic content (team members, publications, partners) is driven by **JSON d
 ├── index.html                     # Landing / home page
 ├── team.html                      # Team page (tabs for each group)
 ├── publications.html              # Publications listing
+├── data.html                      # Data page (links to the datasets on Hugging Face)
 ├── partners.html                  # Partners page
 ├── approach.html                  # Approach overview
 ├── news.html                      # News page
